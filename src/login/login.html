@@ -1,0 +1,6 @@
+<form [formGroup]="f" (ngSubmit)="submit()">
+  <input formControlName="email" placeholder="Email">
+  <input type="password" formControlName="password" placeholder="Password">
+  <button type="submit">Đăng nhập</button>
+</form>
+<a routerLink="/register">Đăng ký</a>

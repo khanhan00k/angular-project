@@ -10,6 +10,11 @@
   <div class="navbar-nav flex-row gap-3">
     <a class="nav-link" routerLink="/tasks">Danh sách</a>
     <a class="nav-link" routerLink="/tasks/add">Thêm công việc</a>
+    <a class="nav-link" routerLink="/register">Đăng ký</a>
+    <a class="nav-link" routerLink="/login">Đăng nhập</a>
+    @if (isLogin()) {
+    <button (click)="logout()">Logout</button>
+  }
   </div>
 </nav>
 <div class="container py-4">
